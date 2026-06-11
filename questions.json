@@ -1,0 +1,160 @@
+{
+  "heading": "G8_Like And Unlike Terms, Types Of Expressions",
+  "topics": [
+    {
+      "heading": "Like And Unlike Terms, Types Of Expressions",
+      "questions": [
+   
+  {
+  "questionNo": 1,
+  "question": [
+    "Liam wants to check whether the following two terms are like terms or unlike terms.<br>Terms: 7x³y²z and 4zy²x³<br>Both the terms have the same variables: ______, ______ and ______.<br>In the term 7x³y²z:<br>The power of x is ______.<br>The power of y is ______.<br>The power of z is ______.<br>In the term 4zy²x³:<br>The power of x is ______.<br>The power of y is ______.<br>The power of z is ______.<br>The powers of the variables are ___dropdown___.<br>Hence, the terms are ___dropdown___."
+  ],
+  "input": ["", "", "", "", "", "", "", "", ""],
+  "dropdown": [
+    ["same", "different"],
+    ["like", "unlike"]
+  ],
+  "answer": ["x", "y", "z", "3", "2", "1", "3", "2", "1", "same", "like"],
+  "stepValidation": [
+    {
+      "start": 0,
+      "end": 3,
+      "type": "anyOrder",
+      "rule": ["x", "y", "z"]
+    }
+  ]
+},
+{
+  "questionNo": 2,
+  "question": [
+    "Emma wants to check whether the following two terms are like terms or unlike terms.<br>Terms: 3a²bc³ and 9ab²c³<br>Both the terms have the same variables: ______, ______ and ______.<br>In the term 3a²bc³:<br>The power of a is ______.<br>The power of b is ______.<br>The power of c is ______.<br>In the term 9ab²c³:<br>The power of a is ______.<br>The power of b is ______.<br>The power of c is ______.<br>The powers of the variables are ___dropdown___.<br>Hence, the terms are ___dropdown___."
+  ],
+  "input": ["", "", "", "", "", "", "", "", ""],
+  "dropdown": [
+    ["same", "different"],
+    ["like", "unlike"]
+  ],
+  "answer": ["a", "b", "c", "2", "1", "3", "1", "2", "3", "different", "unlike"],
+  "stepValidation": [
+    {
+      "start": 0,
+      "end": 3,
+      "type": "anyOrder",
+      "rule": ["a", "b", "c"]
+    }
+  ]
+},
+{
+  "questionNo": 3,
+  "question": [
+    "The pair of like terms in this expression are:<br>8x²y − 3y² + 2x²y + 6y²x"
+  ],
+  "options": [
+    "−3y² and 6y²x",
+    "8x²y and 2x²y",
+    "8x²y and 6y²x",
+    "2x²y and −3y²"
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 4,
+  "question": [
+    "Which of the following terms is not like the others?<br>Terms: 4ab²c³, −7b²ac³, −8ab²c³, 5ba²"
+  ],
+  "options": [
+    "4ab²c³",
+    "−7b²ac³",
+    "−8ab²c³",
+    "5ba²"
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 5,
+  "question": [
+    "How many pairs of like terms are there in the expression?<br>6ab² + 4a²b − 3ab² + 2a²b"
+  ],
+  "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 6,
+  "question": [
+    "Which of the following is a monomial?"
+  ],
+  "options": [
+    "6x + 2",
+    "4x²",
+    "x − 5 + 3",
+    "x² + x + 1"
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 7,
+  "question": [
+    "Which is an example of a binomial?"
+  ],
+  "options": [
+    "A.  x² + 1",
+    "B.  7x³ − 2x",
+    "C.  x² + 3x + 1",
+    "D.  Both A and B"
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 8,
+  "question": [
+    "Which of these expressions is a trinomial?"
+  ],
+  "options": [
+    "3x",
+    "x + 2",
+    "x² + 2x + 1",
+    "5 + 3"
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 9,
+  "question": [
+    "What type of expression is: 9x³ + 2y² − x + 1?"
+  ],
+  "options": [
+    "Monomial",
+    "Binomial",
+    "Trinomial",
+    "Polynomial"
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 10,
+  "question": [
+    "Which expression is only a constant?"
+  ],
+  "options": [
+    "–9",
+    "x²",
+    "6x",
+    "9y + 3"
+  ],
+  "answer": 0
+}
+
+
+
+]
+
+
+    }
+  ]
+}
